@@ -98,7 +98,7 @@ def slashes(x, y, h):
 
 CONTACT = ['+49 152 01935755', 'rn@rninvest.de', 'www.rninvest.de']
 ADDRESS = ['Lochhamer Schlag 12', '82166 Gräfelfing']
-NAME, ROLE = 'Niko Roncevic', 'GESCHÄFTSFÜHRER DER GESELLSCHAFT'
+NAME, ROLE = 'Niko Roncevic', 'GESCHÄFTSFÜHRENDER GESELLSCHAFTER'
 LEAD, GROUP_GAP = 3.5, 1.9        # line spacing and extra space between contact and address, mm
 
 def front():

@@ -105,7 +105,7 @@ Vorderseite:
 - Lochhamer Schlag 12
 - 82166 Gräfelfing
 - Niko Roncevic
-- GESCHÄFTSFÜHRER DER GESELLSCHAFT
+- GESCHÄFTSFÜHRENDER GESELLSCHAFTER
 
 Rückseite:
 
